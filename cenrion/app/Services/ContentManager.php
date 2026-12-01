@@ -506,7 +506,7 @@ class ContentManager
     {
         $title = trim($jobTitle) !== '' ? trim($jobTitle) : 'Position';
         $defaultSubject = 'Application for ' . $title;
-        $careerEmail = config('mail.contact_to', 'career@cenrion.com') ?: 'career@cenrion.com';
+        $careerEmail = config('mail.contact_to', 'careers@cenrion.com') ?: 'careers@cenrion.com';
 
         $buildGmailCompose = static function (string $to, string $subject) use ($title): string {
             $body = "Hi Cenrion Team,\n\nI am writing to apply for the {$title} role.\n\nBest regards,";
@@ -530,7 +530,7 @@ class ContentManager
             $email = trim($matches[1]);
             $query = ltrim($matches[2] ?? '', '?');
 
-            if (!filter_var($email, FILTER_VALIDATE_EMAIL) || strtolower($email) === 'hello@cenrion.com') {
+            if (!filter_var($email, FILTER_VALIDATE_EMAIL) || in_array(strtolower($email), ['hello@cenrion.com', 'career@cenrion.com'], true)) {
                 $email = $careerEmail;
             }
 
@@ -546,7 +546,7 @@ class ContentManager
         }
 
         if (filter_var($raw, FILTER_VALIDATE_EMAIL)) {
-            $email = strtolower($raw) === 'hello@cenrion.com' ? $careerEmail : $raw;
+            $email = in_array(strtolower($raw), ['hello@cenrion.com', 'career@cenrion.com'], true) ? $careerEmail : $raw;
             return ['href' => $buildGmailCompose($email, $defaultSubject), 'external' => false];
         }
 

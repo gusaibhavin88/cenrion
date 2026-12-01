@@ -63,7 +63,7 @@
                             <path fill-rule="evenodd" d="M10 3a.75.75 0 01.75.75v10.638l3.96-4.158a.75.75 0 111.08 1.04l-5.25 5.5a.75.75 0 01-1.08 0l-5.25-5.5a.75.75 0 111.08-1.04l3.96 4.158V3.75A.75.75 0 0110 3z" clip-rule="evenodd"/>
                         </svg>
                     </a>
-                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=career%40cenrion.com&su=Speculative%20Application"
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=careers%40cenrion.com&su=Speculative%20Application"
                        class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold transition-all duration-200 hover:-translate-y-0.5 w-full sm:w-auto text-center"
                        style="background: #FFFFFF; color: #062538; border: 1.5px solid #E2EAF4; box-shadow: 0 4px 14px rgba(0,0,0,0.04);">
                         <svg class="w-4 h-4 text-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -357,7 +357,7 @@
                     <p class="text-sm text-[#5A7184] max-w-md mx-auto mb-6 leading-relaxed">
                         We are continually building relationships with exceptional engineers. Send speculative applications anytime.
                     </p>
-                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=career%40cenrion.com&su=Speculative%20Application" class="btn-accent inline-flex items-center gap-2">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=careers%40cenrion.com&su=Speculative%20Application" class="btn-accent inline-flex items-center gap-2">
                         <span>Send Speculative CV</span>
                         <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                     </a>

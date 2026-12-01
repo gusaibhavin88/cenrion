@@ -49,7 +49,7 @@ class InsightsController extends Controller
     }
 
     /**
-     * Handle Insights newsletter subscription and notify career@cenrion.com.
+     * Handle Insights newsletter subscription and notify careers@cenrion.com.
      */
     public function subscribe(Request $request)
     {

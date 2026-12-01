@@ -9,14 +9,14 @@ use Illuminate\Support\Facades\Mail;
 class MailService
 {
     /**
-     * Send a Mailable to the configured Cenrion inbox (defaulting to career@cenrion.com).
+     * Send a Mailable to the configured Cenrion inbox (defaulting to careers@cenrion.com).
      * Falls back to the log mailer when SMTP host is unconfigured so form submissions never 500.
      *
      * @return bool True if delivered via active mailer, false if logged/fallback was used.
      */
     public function sendToCareer(Mailable $mailable): bool
     {
-        $recipient = config('mail.contact_to', 'career@cenrion.com') ?: 'career@cenrion.com';
+        $recipient = config('mail.contact_to', 'careers@cenrion.com') ?: 'careers@cenrion.com';
         $defaultMailer = config('mail.default', 'log');
         $smtpHost = trim((string) config('mail.mailers.smtp.host', ''));
 

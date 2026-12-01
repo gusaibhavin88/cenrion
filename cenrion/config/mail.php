@@ -16,7 +16,7 @@ return [
 
     'default' => env('MAIL_MAILER', 'log'),
 
-    'contact_to' => env('MAIL_CONTACT_TO', 'career@cenrion.com'),
+    'contact_to' => env('MAIL_CONTACT_TO', 'careers@cenrion.com'),
 
     /*
     |--------------------------------------------------------------------------

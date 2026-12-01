@@ -2067,7 +2067,7 @@
         </div>
 
         <p class="mt-12 text-xs tracking-widest uppercase" style="color:rgba(148,163,184,0.45);">
-            career@cenrion.com · www.cenrion.com
+            careers@cenrion.com · www.cenrion.com
         </p>
 
     </div>

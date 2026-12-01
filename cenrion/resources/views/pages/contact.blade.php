@@ -29,11 +29,11 @@
 
                 {{-- Contact Details --}}
                 <div class="mt-8 space-y-3">
-                    <a href="mailto:career@cenrion.com" class="flex items-center gap-3 group w-fit">
+                    <a href="mailto:careers@cenrion.com" class="flex items-center gap-3 group w-fit">
                         <span class="flex-shrink-0 w-9 h-9 rounded-lg bg-[#06B6D4]/10 flex items-center justify-center group-hover:bg-[#06B6D4]/20 transition-colors duration-200">
                             <svg class="w-4 h-4 text-[#06B6D4]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
                         </span>
-                        <span class="text-[#0D1B2A] font-medium group-hover:text-[#06B6D4] transition-colors duration-200">career@cenrion.com</span>
+                        <span class="text-[#0D1B2A] font-medium group-hover:text-[#06B6D4] transition-colors duration-200">careers@cenrion.com</span>
                     </a>
 
                     <a href="tel:+919998904079" class="flex items-center gap-3 group w-fit">
