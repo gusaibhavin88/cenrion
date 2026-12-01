@@ -13,7 +13,7 @@
             "GitHub Actions",
             "Docker"
         ],
-        "apply_url": "mailto:hello@cenrion.com?subject=Application for Staff SDET and Quality Lead",
+        "apply_url": "mailto:career@cenrion.com?subject=Application%20for%20Staff%20SDET%20%26%20Quality%20Lead",
         "status": "active",
         "order": 3,
         "created_at": "2026-10-01 10:00:00",
@@ -33,7 +33,7 @@
             "Datadog",
             "Go"
         ],
-        "apply_url": "mailto:hello@cenrion.com?subject=Application for Senior Cloud Infrastructure & SRE",
+        "apply_url": "mailto:career@cenrion.com?subject=Application%20for%20Senior%20Cloud%20Infrastructure%20%26%20SRE",
         "status": "active",
         "order": 4,
         "created_at": "2026-10-01 10:00:00",
@@ -47,7 +47,7 @@
         "tech_stack": [
             "sfsfsdfsd"
         ],
-        "apply_url": "dsfsf",
+        "apply_url": "mailto:career@cenrion.com?subject=Application%20for%20efewrewr",
         "status": "active",
         "order": 4,
         "custom_id": "job-6b05b9ad1e89f",

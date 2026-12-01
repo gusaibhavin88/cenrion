@@ -497,6 +497,62 @@ class ContentManager
         return null;
     }
 
+    /**
+     * Resolve a vacancy's apply destination into a webmail compose URL or external URL.
+     *
+     * @return array{href: string, external: bool}
+     */
+    public static function resolveVacancyApplyUrl(?string $rawApply, string $jobTitle): array
+    {
+        $title = trim($jobTitle) !== '' ? trim($jobTitle) : 'Position';
+        $defaultSubject = 'Application for ' . $title;
+        $careerEmail = config('mail.contact_to', 'career@cenrion.com') ?: 'career@cenrion.com';
+
+        $buildGmailCompose = static function (string $to, string $subject) use ($title): string {
+            $body = "Hi Cenrion Team,\n\nI am writing to apply for the {$title} role.\n\nBest regards,";
+            return 'https://mail.google.com/mail/?view=cm&fs=1'
+                . '&to=' . rawurlencode($to)
+                . '&su=' . rawurlencode($subject)
+                . '&body=' . rawurlencode($body);
+        };
+
+        $raw = trim((string)($rawApply ?? ''));
+        if ($raw === '') {
+            return ['href' => $buildGmailCompose($careerEmail, $defaultSubject), 'external' => false];
+        }
+
+        if (preg_match('/^https?:\/\//i', $raw) && filter_var($raw, FILTER_VALIDATE_URL)) {
+            $isGmailCompose = str_contains(strtolower($raw), 'mail.google.com');
+            return ['href' => $raw, 'external' => !$isGmailCompose];
+        }
+
+        if (preg_match('/^mailto:([^?]+)(.*)$/i', $raw, $matches)) {
+            $email = trim($matches[1]);
+            $query = ltrim($matches[2] ?? '', '?');
+
+            if (!filter_var($email, FILTER_VALIDATE_EMAIL) || strtolower($email) === 'hello@cenrion.com') {
+                $email = $careerEmail;
+            }
+
+            $subject = $defaultSubject;
+            if ($query !== '') {
+                parse_str($query, $params);
+                if (!empty($params['subject']) && is_string($params['subject'])) {
+                    $subject = trim($params['subject']);
+                }
+            }
+
+            return ['href' => $buildGmailCompose($email, $subject), 'external' => false];
+        }
+
+        if (filter_var($raw, FILTER_VALIDATE_EMAIL)) {
+            $email = strtolower($raw) === 'hello@cenrion.com' ? $careerEmail : $raw;
+            return ['href' => $buildGmailCompose($email, $defaultSubject), 'external' => false];
+        }
+
+        return ['href' => $buildGmailCompose($careerEmail, $defaultSubject), 'external' => false];
+    }
+
     public function saveVacancy(array $data, ?string $id = null): array
     {
         $techStack = [];
@@ -506,11 +562,8 @@ class ContentManager
             $techStack = array_values(array_filter(array_map('trim', explode(',', $data['tech_stack']))));
         }
 
-        $applyUrl = trim($data['apply_url'] ?? '');
-        if (empty($applyUrl)) {
-            $titleEncoded = urlencode($data['title'] ?? 'Role');
-            $applyUrl = "mailto:hello@cenrion.com?subject=Application for {$titleEncoded}";
-        }
+        $resolved = self::resolveVacancyApplyUrl($data['apply_url'] ?? '', $data['title'] ?? 'Role');
+        $applyUrl = $resolved['href'];
 
         $record = [
             'title' => trim($data['title'] ?? 'Software Engineer'),

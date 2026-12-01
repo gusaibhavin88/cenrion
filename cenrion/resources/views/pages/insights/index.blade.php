@@ -296,13 +296,30 @@
         </p>
 
         {{-- Newsletter Form --}}
-        <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" action="#" method="POST" @submit.prevent>
+        @if(session('newsletter_success'))
+        <div class="max-w-md mx-auto mb-6 flex items-center justify-center gap-2.5 rounded-xl px-4 py-3 text-sm font-medium"
+             style="background: rgba(16,185,129,0.16); border: 1px solid rgba(16,185,129,0.4); color: #6EE7B7;">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/>
+            </svg>
+            <span>{{ session('newsletter_success') }}</span>
+        </div>
+        @endif
+
+        @error('email')
+        <div class="max-w-md mx-auto mb-4 text-xs text-red-300">
+            {{ $message }}
+        </div>
+        @enderror
+
+        <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" action="{{ route('insights.subscribe') }}#newsletter-section" method="POST">
             @csrf
             <label for="newsletter-email" class="sr-only">Email address</label>
             <input
                 id="newsletter-email"
                 type="email"
                 name="email"
+                value="{{ old('email') }}"
                 placeholder="your.email@company.com"
                 required
                 class="flex-1 px-5 py-3.5 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:border-cyan focus:ring-1 focus:ring-cyan transition-colors text-sm"

@@ -135,7 +135,7 @@
                         id="apply_url"
                         value="{{ old('apply_url', $vacancy['apply_url']) }}"
                         class="w-full px-4 py-2.5 rounded-xl border border-[#E2EAF4] bg-[#F8FAFC] focus:bg-white focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 text-xs text-gray-700 transition-all"
-                        placeholder="mailto:hello@cenrion.com?subject=Application for..."
+                        placeholder="mailto:career@cenrion.com?subject=Application%20for%20..."
                     >
                 </div>
 

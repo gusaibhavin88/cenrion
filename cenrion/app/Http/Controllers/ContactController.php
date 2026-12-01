@@ -2,10 +2,17 @@
 
 namespace App\Http\Controllers;
 
+use App\Mail\ContactInquiryMail;
+use App\Services\MailService;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Log;
 
 class ContactController extends Controller
 {
+    public function __construct(protected MailService $mailService)
+    {
+    }
+
     /**
      * Display the Contact page.
      */
@@ -28,9 +35,14 @@ class ContactController extends Controller
             'scope'    => ['required', 'string', 'max:2000'],
         ]);
 
-        // TODO: dispatch a ContactFormSubmitted event / queue a notification
-        // For now we log the enquiry and redirect with a success flash.
-        \Illuminate\Support\Facades\Log::info('Contact enquiry received', [
+        $inquiry = array_merge($validated, [
+            'submitted_at' => now()->toDateTimeString(),
+        ]);
+
+        $this->mailService->storeSubmission('contact_inquiries.json', $inquiry);
+        $this->mailService->sendToCareer(new ContactInquiryMail($inquiry));
+
+        Log::info('Contact enquiry received', [
             'name'    => $validated['name'],
             'email'   => $validated['email'],
             'company' => $validated['company'],
@@ -38,6 +50,6 @@ class ContactController extends Controller
 
         return redirect()
             ->back()
-            ->with('success', 'Thank you! We will be in touch within 1 business day.');
+            ->with('success', 'Thank you! Your message has been sent and we will be in touch within 1 business day.');
     }
 }

@@ -26,6 +26,7 @@ Route::get('/solutions', [SolutionsController::class, 'index'])->name('solutions
 Route::get('/labs', [LabsController::class, 'index'])->name('labs');
 Route::get('/about', [AboutController::class, 'index'])->name('about');
 Route::get('/insights', [InsightsController::class, 'index'])->name('insights');
+Route::post('/insights/subscribe', [InsightsController::class, 'subscribe'])->name('insights.subscribe');
 Route::get('/insights/{slug}', [InsightsController::class, 'show'])->name('insights.show');
 Route::get('/careers', [CareersController::class, 'index'])->name('careers');
 Route::get('/contact', [ContactController::class, 'index'])->name('contact');

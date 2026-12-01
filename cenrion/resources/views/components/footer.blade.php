@@ -194,7 +194,7 @@
                         </div>
                         <div>
                             <p style="color:#5A7184;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:3px;">Email</p>
-                            <a href="mailto:hello@cenrion.com" class="footer-link" style="font-size:13.5px;">hello@cenrion.com</a>
+                            <a href="mailto:career@cenrion.com" class="footer-link" style="font-size:13.5px;">career@cenrion.com</a>
                         </div>
                     </div>
 

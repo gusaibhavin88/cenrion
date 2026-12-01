@@ -21,11 +21,13 @@
     }"
 >
     <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex items-center justify-between">
+        <div class="flex items-center justify-between gap-2 lg:gap-4">
 
-            @include('components.logo', ['variant' => 'white', 'size' => 32])
+            <div class="shrink-0 flex items-center">
+                @include('components.logo', ['variant' => 'white', 'size' => 32])
+            </div>
 
-            <div class="hidden md:flex items-center gap-1 lg:gap-1.5 xl:gap-2">
+            <div class="hidden md:flex md:flex-1 items-center justify-center gap-0.5 lg:gap-1.5 xl:gap-2 min-w-0">
                 {{-- Capabilities --}}
                 @if(($navbarSettings['capabilities']['status'] ?? 'visible') === 'visible')
                 <div class="relative" x-data="{ dropdownOpen: false }" @mouseenter="dropdownOpen = true" @mouseleave="dropdownOpen = false">
@@ -42,7 +44,7 @@
                          x-transition:leave="transition ease-in duration-150"
                          x-transition:leave-start="opacity-100 translate-y-0"
                          x-transition:leave-end="opacity-0 translate-y-2"
-                         class="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-[600px] rounded-2xl shadow-2xl overflow-hidden"
+                         class="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-[600px] max-w-[calc(100vw-2rem)] rounded-2xl shadow-2xl overflow-hidden"
                          style="background: rgba(6, 37, 56, 0.95); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(6,182,212,0.25); box-shadow: 0 20px 48px rgba(0,0,0,0.5); display: none;">
                         <div class="p-6 grid grid-cols-2 gap-4">
                             <a href="{{ route('capabilities') }}" class="group p-4 rounded-xl hover:bg-white/5 transition-colors">
@@ -94,7 +96,7 @@
                          x-transition:leave="transition ease-in duration-150"
                          x-transition:leave-start="opacity-100 translate-y-0"
                          x-transition:leave-end="opacity-0 translate-y-2"
-                         class="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-[600px] rounded-2xl shadow-2xl overflow-hidden"
+                         class="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-[600px] max-w-[calc(100vw-2rem)] rounded-2xl shadow-2xl overflow-hidden"
                          style="background: rgba(6, 37, 56, 0.95); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(6,182,212,0.25); box-shadow: 0 20px 48px rgba(0,0,0,0.5); display: none;">
                         <div class="p-6 grid grid-cols-2 gap-4">
                             <a href="{{ route('solutions') }}" class="group p-4 rounded-xl hover:bg-white/5 transition-colors">
@@ -140,7 +142,7 @@
             </div>
 
             @if(($navbarSettings['contact']['status'] ?? 'visible') === 'visible')
-            <div class="hidden md:flex items-center ml-1 lg:ml-2 shrink-0">
+            <div class="hidden md:flex items-center justify-end ml-1 lg:ml-2 shrink-0">
                 <a href="{{ route('contact') }}" class="btn-accent whitespace-nowrap shrink-0 px-3 py-2 lg:px-3.5 lg:py-2.5 xl:px-5 text-xs lg:text-[13.5px] xl:text-sm font-semibold" style="white-space: nowrap !important;">
                     <span class="whitespace-nowrap">Talk to Us</span>
                     <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" class="shrink-0">
@@ -148,6 +150,8 @@
                     </svg>
                 </a>
             </div>
+            @else
+            <div class="hidden md:block md:w-[115px] lg:w-[130px] xl:w-[148px] ml-1 lg:ml-2 shrink-0" aria-hidden="true"></div>
             @endif
 
             <button

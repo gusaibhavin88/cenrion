@@ -48,7 +48,7 @@
                 <div class="w-6 h-6 rounded-md bg-cyan-500 flex items-center justify-center font-black text-xs text-white">C</div>
                 <span>Cenrion</span>
             </div>
-            <div class="flex flex-wrap items-center gap-1.5 text-xs">
+            <div class="flex flex-1 flex-wrap items-center justify-center gap-1.5 text-xs">
                 @foreach($navbar as $key => $item)
                     @if($key !== 'contact')
                         <div x-show="navbarState['{{ $key }}'] === 'visible'" class="px-2.5 py-1 rounded-lg {{ $key === 'labs' ? 'bg-cyan-500 text-white font-semibold' : 'text-gray-300 hover:text-white bg-white/5' }}">
@@ -57,8 +57,8 @@
                     @endif
                 @endforeach
             </div>
-            <div x-show="navbarState['contact'] === 'visible'" class="shrink-0">
-                <span class="px-3 py-1 rounded-lg bg-cyan-500 font-bold text-white text-xs">Talk to Us</span>
+            <div class="shrink-0 min-w-[88px] flex justify-end">
+                <span x-show="navbarState['contact'] === 'visible'" class="px-3 py-1 rounded-lg bg-cyan-500 font-bold text-white text-xs">Talk to Us</span>
             </div>
         </div>
     </div>
