@@ -1,0 +1,4 @@
+name: cenrion
+
+include:
+  - path: cenrion/docker-compose.yml

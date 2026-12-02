@@ -278,7 +278,7 @@
     <div style="position:absolute;left:-80px;top:20%;width:420px;height:420px;background:radial-gradient(circle,rgba(6,182,212,0.15),transparent 70%);border-radius:9999px;pointer-events:none;"></div>
     <div style="position:absolute;right:-80px;bottom:10%;width:420px;height:420px;background:radial-gradient(circle,rgba(6,182,212,0.15),transparent 70%);border-radius:9999px;pointer-events:none;"></div>
 
-    <div class="relative z-10 max-w-4xl mx-auto px-6 sm:px-8 lg:px-10 text-center" data-animate="fade-up">
+    <!-- <div class="relative z-10 max-w-4xl mx-auto px-6 sm:px-8 lg:px-10 text-center" data-animate="fade-up">
 
         {{-- Icon --}}
         <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl mb-6"
@@ -334,7 +334,7 @@
 
         <p class="text-gray-400 text-xs mt-4">Zero spam. Unsubscribe with one click any time.</p>
 
-    </div>
+    </div> -->
 </section>
 
 @endsection
