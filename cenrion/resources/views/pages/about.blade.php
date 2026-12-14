@@ -550,7 +550,7 @@
                             </div>
                         </div>
                         <span class="text-[11px] font-mono font-bold px-2.5 py-0.5 rounded-full text-emerald-700"
-                              style="background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.25);">6 Engines</span>
+                              style="background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.25);">7 Engines</span>
                     </div>
 
                     {{-- Technology Chips Grid --}}
@@ -559,6 +559,7 @@
                             ['name' => 'Laravel', 'highlight' => true],
                             ['name' => 'Node.js', 'highlight' => true],
                             ['name' => 'Go', 'highlight' => true],
+                            ['name' => 'Java', 'highlight' => true],
                             ['name' => 'Python / FastAPI', 'highlight' => false],
                             ['name' => 'PostgreSQL', 'highlight' => false],
                             ['name' => 'Redis', 'highlight' => false],

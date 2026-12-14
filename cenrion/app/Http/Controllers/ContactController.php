@@ -52,6 +52,6 @@ class ContactController extends Controller
 
         return redirect()
             ->back()
-            ->with('success', 'Thank you! Your message has been sent and we will be in touch within 1 business day.');
+            ->with('success', 'Thank you! Your message has been sent and we will be in touch within 1 - 2 business day.');
     }
 }
