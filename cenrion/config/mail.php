@@ -18,6 +18,8 @@ return [
 
     'contact_to' => env('MAIL_CONTACT_TO', 'careers@cenrion.com'),
 
+    'contact_hello_to' => env('MAIL_CONTACT_HELLO_TO', 'hello@cenrion.com'),
+
     /*
     |--------------------------------------------------------------------------
     | Mailer Configurations

@@ -39,8 +39,10 @@ class ContactController extends Controller
             'submitted_at' => now()->toDateTimeString(),
         ]);
 
+        $recipient = config('mail.contact_hello_to', 'hello@cenrion.com') ?: 'hello@cenrion.com';
+
         $this->mailService->storeSubmission('contact_inquiries.json', $inquiry);
-        $this->mailService->sendToCareer(new ContactInquiryMail($inquiry));
+        $this->mailService->sendTo(new ContactInquiryMail($inquiry), $recipient);
 
         Log::info('Contact enquiry received', [
             'name'    => $validated['name'],

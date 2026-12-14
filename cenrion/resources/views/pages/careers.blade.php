@@ -63,7 +63,7 @@
                             <path fill-rule="evenodd" d="M10 3a.75.75 0 01.75.75v10.638l3.96-4.158a.75.75 0 111.08 1.04l-5.25 5.5a.75.75 0 01-1.08 0l-5.25-5.5a.75.75 0 111.08-1.04l3.96 4.158V3.75A.75.75 0 0110 3z" clip-rule="evenodd"/>
                         </svg>
                     </a>
-                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=careers%40cenrion.com&su=Speculative%20Application"
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=careers%40cenrion.com&su=Resume%20for%20Cenrion%20Application"
                        class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold transition-all duration-200 hover:-translate-y-0.5 w-full sm:w-auto text-center"
                        style="background: #FFFFFF; color: #062538; border: 1.5px solid #E2EAF4; box-shadow: 0 4px 14px rgba(0,0,0,0.04);">
                         <svg class="w-4 h-4 text-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -76,8 +76,8 @@
                 {{-- Culture Metrics --}}
                 <div class="grid grid-cols-3 gap-4 pt-6 border-t" style="border-color: #E2EAF4;" data-animate data-delay="200">
                     <div>
-                        <div class="text-2xl lg:text-3xl font-extrabold tracking-tight mb-1" style="color: #062538; font-family:'Plus Jakarta Sans',sans-serif;">100%</div>
-                        <div class="text-xs font-semibold uppercase tracking-wider" style="color: #0891B2;">Remote-Friendly</div>
+                        <div class="text-2xl lg:text-3xl font-extrabold tracking-tight mb-1" style="color: #062538; font-family:'Plus Jakarta Sans',sans-serif;">Hybrid</div>
+                        <div class="text-xs font-semibold uppercase tracking-wider" style="color: #0891B2;">Work Culture</div>
                     </div>
                     <div>
                         <div class="text-2xl lg:text-3xl font-extrabold tracking-tight mb-1" style="color: #062538; font-family:'Plus Jakarta Sans',sans-serif;">High</div>
@@ -264,36 +264,6 @@
             </p>
         </div>
 
-        {{-- Hiring Metrics & Culture Telemetry Pill --}}
-        <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-6 mb-12" data-animate="fade-up" data-delay="80">
-            <div class="flex items-center gap-2 px-4 py-2 rounded-xl bg-white border text-xs font-bold"
-                 style="border-color:#E2EAF4; color:#062538; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
-                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                <span>{{ count($vacancies ?? []) }} Active Cohort Roles</span>
-            </div>
-            <div class="flex items-center gap-2 px-4 py-2 rounded-xl bg-white border text-xs font-bold"
-                 style="border-color:#E2EAF4; color:#062538; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
-                <svg class="w-3.5 h-3.5 text-cyan" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253M3 12a8.96 8.96 0 01.284-2.253"/>
-                </svg>
-                <span>100% Async &amp; Remote</span>
-            </div>
-            <div class="flex items-center gap-2 px-4 py-2 rounded-xl bg-white border text-xs font-bold"
-                 style="border-color:#E2EAF4; color:#062538; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
-                <svg class="w-3.5 h-3.5 text-indigo-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                </svg>
-                <span>Direct Architect Interview</span>
-            </div>
-            <div class="flex items-center gap-2 px-4 py-2 rounded-xl bg-white border text-xs font-bold"
-                 style="border-color:#E2EAF4; color:#062538; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
-                <svg class="w-3.5 h-3.5 text-amber-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                </svg>
-                <span>&lt; 48h Response SLA</span>
-            </div>
-        </div>
-
         {{-- Dynamic Open Vacancy Cards (2x2 Grid) --}}
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6 mb-12 items-stretch">
             @forelse($vacancies as $index => $vacancy)
@@ -357,7 +327,7 @@
                     <p class="text-sm text-[#5A7184] max-w-md mx-auto mb-6 leading-relaxed">
                         We are continually building relationships with exceptional engineers. Send speculative applications anytime.
                     </p>
-                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=careers%40cenrion.com&su=Speculative%20Application" class="btn-accent inline-flex items-center gap-2">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=careers%40cenrion.com&su=Resume%20for%20Cenrion%20Application" class="btn-accent inline-flex items-center gap-2">
                         <span>Send Speculative CV</span>
                         <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                     </a>
@@ -530,10 +500,9 @@
                             <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
                             Fast Process
                         </span>
-                        <span class="text-xs font-mono font-bold text-emerald-600">&lt; 7 Days</span>
                     </div>
-                    <h4 class="text-xs font-bold mb-1" style="color: #062538;">2-Stage Interview</h4>
-                    <p class="text-[11px] leading-relaxed" style="color: #64748B;">Practical system design and pair programming. No leetcode tricks.</p>
+                    <h4 class="text-xs font-bold mb-1" style="color: #062538;">Skill-Based Evaluation</h4>
+                    <p class="text-[11px] leading-relaxed" style="color: #64748B;">Assessing technical skills through practical tasks and real-world scenarios.</p>
                 </div>
 
                 <div class="w-full max-w-[280px] p-4 rounded-2xl border transition-all duration-300 hover:-translate-y-1"
@@ -541,12 +510,12 @@
                     <div class="flex items-center justify-between mb-2">
                         <span class="text-[10px] font-extrabold uppercase tracking-wider text-cyan flex items-center gap-1.5">
                             <span class="w-2 h-2 rounded-full bg-cyan"></span>
-                            Location
+                            Work Model
                         </span>
-                        <span class="text-xs font-mono font-bold" style="color: #0891B2;">Global Async</span>
+                        <span class="text-xs font-mono font-bold" style="color: #0891B2;">Hybrid</span>
                     </div>
-                    <h4 class="text-xs font-bold mb-1" style="color: #062538;">Work Across Borders</h4>
-                    <p class="text-[11px] leading-relaxed" style="color: #64748B;">Competitive compensation in USD or EUR with flexibility.</p>
+                    <h4 class="text-xs font-bold mb-1" style="color: #062538;">Hybrid Work Culture</h4>
+                    <p class="text-[11px] leading-relaxed" style="color: #64748B;">Flexible hybrid work culture balancing focused deep work with in-person collaboration.</p>
                 </div>
 
                 <div class="flex items-center gap-2 pl-4 opacity-40">

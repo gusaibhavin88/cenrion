@@ -630,7 +630,7 @@
                 }
             </style>
             
-            <div class="w-full overflow-x-auto no-scrollbar pb-2">
+            <div class="w-full overflow-x-auto lg:overflow-visible no-scrollbar pt-4 pb-5 px-2 lg:px-0">
                 <div class="grid gap-2 sm:gap-3 md:gap-4 lg:gap-5 items-stretch gap-bridge-grid min-w-[340px]">
                     {{-- Left Box: What AI accelerated (Cyan / Tech acceleration theme - compact) --}}
                     <div class="min-w-0 p-2 sm:p-3.5 md:p-4 lg:p-5 rounded-xl sm:rounded-2xl border transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between"
@@ -950,7 +950,7 @@
                 'label' => 'AI & ML',
                 'badge' => 'INTELLIGENCE',
                 'icon' => 'M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z',
-                'techs' => ['Python', 'PyTorch', 'OpenAI API', 'LangChain', 'TensorFlow'],
+                'techs' => ['Python', 'PyTorch', 'OpenAI API', 'Claude API', 'Gemini API', 'LangChain', 'TensorFlow', 'Hugging Face'],
                 'cardBg' => 'linear-gradient(155deg, rgba(168,85,247,0.16) 0%, rgba(15,23,42,0.95) 55%, rgba(139,92,246,0.06) 100%)',
                 'cardBorder' => 'rgba(168,85,247,0.4)',
                 'cardShadow' => '0 12px 30px -10px rgba(168,85,247,0.3)',
@@ -966,7 +966,7 @@
                 'label' => 'Frontend',
                 'badge' => 'INTERFACE',
                 'icon' => 'M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5',
-                'techs' => ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Vue.js'],
+                'techs' => ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Vue.js', 'Angular', 'Alpine.js', 'Redux'],
                 'cardBg' => 'linear-gradient(155deg, rgba(6,182,212,0.18) 0%, rgba(15,23,42,0.95) 55%, rgba(14,165,233,0.06) 100%)',
                 'cardBorder' => 'rgba(6,182,212,0.4)',
                 'cardShadow' => '0 12px 30px -10px rgba(6,182,212,0.3)',
@@ -982,7 +982,7 @@
                 'label' => 'Backend',
                 'badge' => 'SYSTEMS',
                 'icon' => 'M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3m3 3a3 3 0 100 6h13.5a3 3 0 100-6m-16.5-3a3 3 0 013-3h13.5a3 3 0 013 3m-19.5 0a4.5 4.5 0 019 0m-9 0a4.5 4.5 0 018.573-1.917',
-                'techs' => ['Node.js', 'Go', 'Laravel', 'FastAPI', 'PostgreSQL'],
+                'techs' => ['Java', 'Spring Boot', 'Node.js', 'Go', 'Laravel', 'FastAPI', 'PostgreSQL', 'Redis'],
                 'cardBg' => 'linear-gradient(155deg, rgba(16,185,129,0.16) 0%, rgba(15,23,42,0.95) 55%, rgba(5,150,105,0.06) 100%)',
                 'cardBorder' => 'rgba(16,185,129,0.4)',
                 'cardShadow' => '0 12px 30px -10px rgba(16,185,129,0.3)',
@@ -998,7 +998,7 @@
                 'label' => 'Cloud & DevOps',
                 'badge' => 'INFRASTRUCTURE',
                 'icon' => 'M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z',
-                'techs' => ['AWS', 'Azure', 'GCP', 'Kubernetes', 'Terraform'],
+                'techs' => ['AWS', 'Azure', 'GCP', 'Docker', 'Kubernetes', 'Terraform', 'GitHub Actions', 'CI/CD'],
                 'cardBg' => 'linear-gradient(155deg, rgba(245,158,11,0.16) 0%, rgba(15,23,42,0.95) 55%, rgba(239,68,68,0.06) 100%)',
                 'cardBorder' => 'rgba(245,158,11,0.4)',
                 'cardShadow' => '0 12px 30px -10px rgba(245,158,11,0.3)',
@@ -1065,7 +1065,7 @@
         </div>
 
         {{-- 5-Box Step-by-Step Flow Pipeline (Strictly Horizontal Line) --}}
-        <div class="overflow-x-auto pb-6 mb-12" style="-webkit-overflow-scrolling: touch;">
+        <div class="overflow-x-auto lg:overflow-visible pt-4 pb-4 px-2 lg:px-0 mb-3" style="-webkit-overflow-scrolling: touch;">
             <div class="grid grid-cols-5 gap-3 lg:gap-4 min-w-[900px] lg:min-w-0 relative">
                 @php
                     $flowSteps = [
@@ -1168,15 +1168,15 @@
         </div>
 
         {{-- Mobile Swipe Indicator (Visible only on mobile/tablet) --}}
-        <div class="flex items-center justify-center gap-2 text-xs font-semibold text-cyan/80 lg:hidden -mt-6 mb-10">
+        <div class="flex items-center justify-center gap-2 text-xs font-semibold text-cyan/80 lg:hidden -mt-1 mb-4">
             <svg class="w-4 h-4 animate-pulse" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
             </svg>
             <span>Swipe horizontally to view all 5 pipeline gates</span>
         </div>
 
-        <div class="w-full mb-12" data-animate>
-            <div class="flex items-center justify-center gap-4 px-6 py-4 rounded-2xl" style="background:linear-gradient(90deg,rgba(6,182,212,0.08) 0%,rgba(6,182,212,0.15) 50%,rgba(6,182,212,0.08) 100%);border:1px solid rgba(6,182,212,0.25);">
+        <div class="w-full mb-5" data-animate>
+            <div class="flex items-center justify-center gap-4 px-6 py-3 rounded-2xl" style="background:linear-gradient(90deg,rgba(6,182,212,0.08) 0%,rgba(6,182,212,0.15) 50%,rgba(6,182,212,0.08) 100%);border:1px solid rgba(6,182,212,0.25);">
                 <span class="inline-flex items-center gap-2 shrink-0">
                     <span class="inline-block w-2.5 h-2.5 rounded-full" style="background:#06B6D4;box-shadow:0 0 8px #06B6D4;"></span>
                     <span style="color:#06B6D4;font-weight:800;font-size:0.95rem;letter-spacing:0.04em;">QA layer</span>
@@ -1996,13 +1996,6 @@
                     <div class="flex-1 relative z-10">
                         <div class="flex items-center gap-3 mb-1">
                             <h3 class="font-bold text-lg" style="color:#062538; font-family:'Plus Jakarta Sans',sans-serif;">Recommend</h3>
-                            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider text-white"
-                                  style="background: #06B6D4; box-shadow: 0 2px 10px rgba(6,182,212,0.35);">
-                                <svg class="w-2.5 h-2.5 text-white" fill="currentColor" viewBox="0 0 20 20">
-                                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/>
-                                </svg>
-                                Recommended Fit
-                            </span>
                         </div>
                         <p class="text-sm leading-relaxed" style="color:#5A7184;">
                             A prioritised engineering roadmap to <span style="color:#0891B2; font-weight:600;">scale with confidence</span>
@@ -2067,7 +2060,7 @@
         </div>
 
         <p class="mt-12 text-xs tracking-widest uppercase" style="color:rgba(148,163,184,0.45);">
-            careers@cenrion.com · www.cenrion.com
+            hello@cenrion.com · www.cenrion.com
         </p>
 
     </div>

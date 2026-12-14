@@ -50,11 +50,16 @@
                         <span class="text-[#0D1B2A] font-medium group-hover:text-[#06B6D4] transition-colors duration-200">linkedin.com/company/cenrion</span>
                     </a>
 
-                    <div class="flex items-center gap-3">
-                        <span class="flex-shrink-0 w-9 h-9 rounded-lg bg-[#06B6D4]/10 flex items-center justify-center">
+                    <div class="flex items-start gap-3">
+                        <span class="flex-shrink-0 w-9 h-9 rounded-lg bg-[#06B6D4]/10 flex items-center justify-center mt-0.5">
                             <svg class="w-4 h-4 text-[#06B6D4]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
                         </span>
-                        <span class="text-[#5A7184] font-medium">Cenrion Technologies Private Limited</span>
+                        <span class="text-[#5A7184] font-medium leading-relaxed">
+                            Cenrion Technologies Pvt Ltd<br>
+                            905, Iconic Shyamal, Shyamal Cross Road,<br>
+                            132 Ring Road, Satellite,<br>
+                            Ahmedabad - 380015
+                        </span>
                     </div>
                 </div>
 

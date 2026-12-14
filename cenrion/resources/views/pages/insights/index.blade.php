@@ -63,30 +63,6 @@
                             <path fill-rule="evenodd" d="M10 3a.75.75 0 01.75.75v10.638l3.96-4.158a.75.75 0 111.08 1.04l-5.25 5.5a.75.75 0 01-1.08 0l-5.25-5.5a.75.75 0 111.08-1.04l3.96 4.158V3.75A.75.75 0 0110 3z" clip-rule="evenodd"/>
                         </svg>
                     </a>
-                    <a href="#newsletter-section"
-                       class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold transition-all duration-200 hover:-translate-y-0.5"
-                       style="background: #FFFFFF; color: #062538; border: 1.5px solid #E2EAF4; box-shadow: 0 4px 14px rgba(0,0,0,0.04);">
-                        <svg class="w-4 h-4 text-cyan" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/>
-                        </svg>
-                        Stay Updated
-                    </a>
-                </div>
-
-                {{-- Research Metrics --}}
-                <div class="grid grid-cols-3 gap-4 pt-6 border-t" style="border-color: #E2EAF4;" data-animate data-delay="200">
-                    <div>
-                        <div class="text-2xl lg:text-3xl font-extrabold tracking-tight mb-1" style="color: #062538; font-family:'Plus Jakarta Sans',sans-serif;">100%</div>
-                        <div class="text-xs font-semibold uppercase tracking-wider" style="color: #0891B2;">Peer Reviewed</div>
-                    </div>
-                    <div>
-                        <div class="text-2xl lg:text-3xl font-extrabold tracking-tight mb-1" style="color: #062538; font-family:'Plus Jakarta Sans',sans-serif;">Real</div>
-                        <div class="text-xs font-semibold uppercase tracking-wider" style="color: #0891B2;">Production Data</div>
-                    </div>
-                    <div>
-                        <div class="text-2xl lg:text-3xl font-extrabold tracking-tight mb-1" style="color: #062538; font-family:'Plus Jakarta Sans',sans-serif;">Quarterly</div>
-                        <div class="text-xs font-semibold uppercase tracking-wider" style="color: #0891B2;">Applied AI Reports</div>
-                    </div>
                 </div>
             </div>
 
@@ -269,72 +245,6 @@
         </div>
 
     </div>
-</section>
-
-{{-- ============================================================
-     NEWSLETTER SUBSCRIPTION SECTION (Deep Navy)
-     ============================================================ --}}
-<section id="newsletter-section" class="py-24 relative overflow-hidden" style="background:#062538;">
-    <div style="position:absolute;left:-80px;top:20%;width:420px;height:420px;background:radial-gradient(circle,rgba(6,182,212,0.15),transparent 70%);border-radius:9999px;pointer-events:none;"></div>
-    <div style="position:absolute;right:-80px;bottom:10%;width:420px;height:420px;background:radial-gradient(circle,rgba(6,182,212,0.15),transparent 70%);border-radius:9999px;pointer-events:none;"></div>
-
-    <!-- <div class="relative z-10 max-w-4xl mx-auto px-6 sm:px-8 lg:px-10 text-center" data-animate="fade-up">
-
-        {{-- Icon --}}
-        <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl mb-6"
-             style="background: rgba(6,182,212,0.15); border: 1.5px solid rgba(6,182,212,0.3);">
-            <svg class="w-7 h-7 text-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/>
-            </svg>
-        </div>
-
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-3" style="font-family:'Plus Jakarta Sans',sans-serif;">
-            Stay Sharp with Cenrion Insights
-        </h2>
-        <p class="text-gray-300 mb-8 max-w-lg mx-auto leading-relaxed text-sm sm:text-base">
-            Technical breakdowns, engineering perspectives, and real AI architecture. No spam, no marketing fluff :  delivered straight to your inbox.
-        </p>
-
-        {{-- Newsletter Form --}}
-        @if(session('newsletter_success'))
-        <div class="max-w-md mx-auto mb-6 flex items-center justify-center gap-2.5 rounded-xl px-4 py-3 text-sm font-medium"
-             style="background: rgba(16,185,129,0.16); border: 1px solid rgba(16,185,129,0.4); color: #6EE7B7;">
-            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/>
-            </svg>
-            <span>{{ session('newsletter_success') }}</span>
-        </div>
-        @endif
-
-        @error('email')
-        <div class="max-w-md mx-auto mb-4 text-xs text-red-300">
-            {{ $message }}
-        </div>
-        @enderror
-
-        <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" action="{{ route('insights.subscribe') }}#newsletter-section" method="POST">
-            @csrf
-            <label for="newsletter-email" class="sr-only">Email address</label>
-            <input
-                id="newsletter-email"
-                type="email"
-                name="email"
-                value="{{ old('email') }}"
-                placeholder="your.email@company.com"
-                required
-                class="flex-1 px-5 py-3.5 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:border-cyan focus:ring-1 focus:ring-cyan transition-colors text-sm"
-                style="background: #0A2D44; border: 1.5px solid rgba(6,182,212,0.3);">
-            <button
-                type="submit"
-                class="btn-accent whitespace-nowrap"
-                style="padding: 12px 28px; font-size: 14px;">
-                Subscribe
-            </button>
-        </form>
-
-        <p class="text-gray-400 text-xs mt-4">Zero spam. Unsubscribe with one click any time.</p>
-
-    </div> -->
 </section>
 
 @endsection

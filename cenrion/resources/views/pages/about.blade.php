@@ -226,16 +226,17 @@
             </h2>
         </div>
 
-        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4">
             @foreach([
                 ['2012', 'Software Engineer', '#06B6D4'],
                 ['2014', 'SDET Engineer', '#0891B2'],
                 ['2017', 'Specialization Lead, SDET', '#6366F1'],
                 ['2021', 'QE Manager', '#8B5CF6'],
                 ['2023', 'Delivery Manager', '#F59E0B'],
-                ['2025+', 'Senior Delivery Manager', '#10B981'],
+                ['2025', 'Senior Delivery Manager', '#10B981'],
+                ['2026', 'Founder & CEO', '#0284C7'],
             ] as $i => $role)
-            <div class="p-6 rounded-3xl bg-white border text-center relative overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+            <div class="p-6 rounded-3xl bg-white border text-center relative overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-lg {{ $loop->last ? 'col-span-2 md:col-span-1' : '' }}"
                  style="border: 1.5px solid #E2EAF4;" data-animate data-delay="{{ $i * 60 }}">
                 <div style="position:absolute;top:0;left:0;right:0;height:3px;background:{{ $role[2] }};"></div>
                 <span class="inline-flex px-3 py-1 rounded-full text-xs font-black uppercase mb-3 text-white"
